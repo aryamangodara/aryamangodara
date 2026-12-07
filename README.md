@@ -1,10 +1,6 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:10b981&height=190&section=header&text=Aryaman%20Godara&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=AI%20Engineer%20%C2%B7%20M.Sc.%20Data%20Science%20%40%20Universit%C3%A4t%20Trier&descSize=16&descAlignY=58" width="100%" alt="Aryaman Godara"/>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2800&pause=900&color=10B981&center=true&vCenter=true&width=640&lines=I+build+production+RAG+pipelines+and+LLM+agents;Contributing+to+Home+Assistant+Core+%F0%9F%8F%A0;Contributing+to+Haystack+%26+Humanbound;Open+to+working-student+roles+in+Germany+%F0%9F%87%A9%F0%9F%87%AA" alt="I build production RAG pipelines and LLM agents"/>
-</p>
-
-<p align="center">
   <a href="https://www.linkedin.com/in/aryamangodara/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://medium.com/@aryamangodara"><img src="https://img.shields.io/badge/Medium-111111?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/></a>
   <a href="https://x.com/aryamangodara"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
