@@ -87,8 +87,8 @@ A collection of casual mobile games.<br>
 
 #### Tech stack
 
-**AI / ML:** Python · PyTorch · Hugging Face (Transformers, Diffusers) · LangChain · scikit-learn · RAG · agents
-**Retrieval:** FAISS · Pinecone
+**AI / ML:** Python · PyTorch · Hugging Face (Transformers, Diffusers) · LangChain · scikit-learn · RAG · agents<br>
+**Retrieval:** FAISS · Pinecone<br>
 **Backend & ops:** FastAPI · PostgreSQL · Alembic · Docker · GitHub Actions · AWS EC2
 
 #### Elsewhere
