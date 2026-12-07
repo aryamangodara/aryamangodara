@@ -5,7 +5,7 @@ I build production LLM systems: RAG pipelines, agents, and the Python backends t
 
 - 🎓 M.Sc. Data Science, Universität Trier (2026 – present)
 - 💼 Previously AI Engineer at **Visteon** (RAG and LLM applications) and **AP Guru** (AI grading engine, FastAPI backend)
-- 🇩🇪 Open to working student and internship roles in AI / ML engineering in Germany
+- 🇩🇪 🇱🇺 Open to working student and internship roles in AI / ML engineering in Germany and Luxembourg
 
 ---
 
