@@ -1,4 +1,4 @@
-### Hi, I'm Aryaman 👋
+# Hi, I'm Aryaman Godara 👋
 
 AI Engineer and M.Sc. Data Science student at **Universität Trier**, Germany.
 I build production LLM systems: RAG pipelines, agents, and the Python backends that run them.
