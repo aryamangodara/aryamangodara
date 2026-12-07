@@ -14,7 +14,6 @@ from __future__ import annotations
 import html
 import json
 import os
-import re
 import sys
 import urllib.parse
 import urllib.request
@@ -26,7 +25,6 @@ USER = "aryamangodara"
 SINCE = "2026-01-01"
 # Owners whose repositories are skipped besides your own (e.g. friends' repos).
 EXCLUDE_OWNERS = {USER.lower()}
-MAX_PRS_PER_REPO = 4
 
 README = Path(__file__).resolve().parent.parent / "README.md"
 START = "<!-- CONTRIBUTIONS:START -->"
@@ -59,17 +57,6 @@ def repo_of(item: dict) -> str:
     return item["repository_url"].split("/repos/", 1)[1]
 
 
-def clean_title(title: str) -> str:
-    # "feat(engine): let X do Y" -> "Let X do Y"
-    title = re.sub(r"^\w+(\([^)]*\))?!?:\s*", "", title.strip())
-    return title[:1].upper() + title[1:]
-
-
-def code_ticks(text: str) -> str:
-    """Escape HTML, then turn `code` spans into <code>."""
-    return re.sub(r"`([^`]+)`", r"<code>\1</code>", html.escape(text, quote=False))
-
-
 def short_count(n: int) -> str:
     return f"{n / 1000:.1f}k".replace(".0k", "k") if n >= 1000 else str(n)
 
@@ -96,19 +83,21 @@ def build() -> str:
         meta = get(f"{API}/repos/{full_name}")
         owner = meta["owner"]["login"]
         stars = short_count(meta["stargazers_count"])
-        links = "<br>".join(
-            f'<a href="{p["html_url"]}">{code_ticks(clean_title(p["title"]))}</a>' for p in prs[:MAX_PRS_PER_REPO]
-        )
-        extra = len(prs) - MAX_PRS_PER_REPO
-        if extra > 0:
-            more = f"https://github.com/{full_name}/pulls?q=is%3Apr+author%3A{USER}+is%3Amerged"
-            links += f'<br><a href="{more}"><sub>+{extra} more</sub></a>'
+        # GitHub's is:merged search sometimes misses a merged PR. Link to it only when it
+        # finds them all; otherwise link to all of the user's PRs in the repo.
+        indexed = get(
+            f"{API}/search/issues?q={urllib.parse.quote(f'repo:{full_name} is:pr author:{USER} is:merged')}&per_page=1"
+        )["total_count"]
+        merged_q = "+is%3Amerged" if indexed >= len(prs) else ""
+        merged_url = f"https://github.com/{full_name}/pulls?q=is%3Apr+author%3A{USER}{merged_q}"
+        badge = f"https://img.shields.io/badge/merged%20PRs-{len(prs)}-10b981?style=for-the-badge&logo=github&logoColor=white"
         rows.append(
             "<tr>\n"
             f'<td align="center" width="96"><a href="{meta["html_url"]}"><img src="https://github.com/{owner}.png?size=96" width="44" alt="{owner}"></a></td>\n'
-            f'<td width="260"><a href="{meta["html_url"]}"><b>{html.escape(meta["full_name"])}</b></a><br>'
-            f'<sub>⭐ {stars} · {len(prs)} merged</sub></td>\n'
-            f"<td>{links}</td>\n"
+            f'<td width="300"><a href="{meta["html_url"]}"><b>{html.escape(meta["full_name"])}</b></a><br>'
+            f"<sub>⭐ {stars} stars</sub></td>\n"
+            f'<td align="center"><a href="{merged_url}"><img src="{badge}" alt="{len(prs)} merged PRs"></a><br>'
+            f'<sub><a href="{merged_url}">View my merged PRs →</a></sub></td>\n'
             "</tr>"
         )
 

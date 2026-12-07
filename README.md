@@ -33,18 +33,18 @@ class Aryaman:
 <table align="center">
 <tr>
 <td align="center" width="96"><a href="https://github.com/home-assistant/core"><img src="https://github.com/home-assistant.png?size=96" width="44" alt="home-assistant"></a></td>
-<td width="260"><a href="https://github.com/home-assistant/core"><b>home-assistant/core</b></a><br><sub>⭐ 92.8k · 2 merged</sub></td>
-<td><a href="https://github.com/home-assistant/core/pull/196829">Add diagnostics to MeteoAlarm</a><br><a href="https://github.com/home-assistant/core/pull/195103">Add diagnostics to GeoSphere Austria Warnings</a></td>
+<td width="300"><a href="https://github.com/home-assistant/core"><b>home-assistant/core</b></a><br><sub>⭐ 92.8k stars</sub></td>
+<td align="center"><a href="https://github.com/home-assistant/core/pulls?q=is%3Apr+author%3Aaryamangodara"><img src="https://img.shields.io/badge/merged%20PRs-2-10b981?style=for-the-badge&logo=github&logoColor=white" alt="2 merged PRs"></a><br><sub><a href="https://github.com/home-assistant/core/pulls?q=is%3Apr+author%3Aaryamangodara">View my merged PRs →</a></sub></td>
 </tr>
 <tr>
 <td align="center" width="96"><a href="https://github.com/deepset-ai/haystack"><img src="https://github.com/deepset-ai.png?size=96" width="44" alt="deepset-ai"></a></td>
-<td width="260"><a href="https://github.com/deepset-ai/haystack"><b>deepset-ai/haystack</b></a><br><sub>⭐ 27.2k · 3 merged</sub></td>
-<td><a href="https://github.com/deepset-ai/haystack/pull/13843">Fall back to str() when a tool result's to_dict fails</a><br><a href="https://github.com/deepset-ai/haystack/pull/13642">Let Pipeline.connect accept a Literal output for an input of its value type</a><br><a href="https://github.com/deepset-ai/haystack/pull/13621">Mark optional run variables in MetaFieldRanker and FilterRetriever tables</a></td>
+<td width="300"><a href="https://github.com/deepset-ai/haystack"><b>deepset-ai/haystack</b></a><br><sub>⭐ 27.2k stars</sub></td>
+<td align="center"><a href="https://github.com/deepset-ai/haystack/pulls?q=is%3Apr+author%3Aaryamangodara+is%3Amerged"><img src="https://img.shields.io/badge/merged%20PRs-3-10b981?style=for-the-badge&logo=github&logoColor=white" alt="3 merged PRs"></a><br><sub><a href="https://github.com/deepset-ai/haystack/pulls?q=is%3Apr+author%3Aaryamangodara+is%3Amerged">View my merged PRs →</a></sub></td>
 </tr>
 <tr>
 <td align="center" width="96"><a href="https://github.com/humanbound/humanbound"><img src="https://github.com/humanbound.png?size=96" width="44" alt="humanbound"></a></td>
-<td width="260"><a href="https://github.com/humanbound/humanbound"><b>humanbound/humanbound</b></a><br><sub>⭐ 279 · 2 merged</sub></td>
-<td><a href="https://github.com/humanbound/humanbound/pull/208">Add hb orchestrators list, new and validate</a><br><a href="https://github.com/humanbound/humanbound/pull/181">Load custom orchestrators as packages so they can import their own modules</a></td>
+<td width="300"><a href="https://github.com/humanbound/humanbound"><b>humanbound/humanbound</b></a><br><sub>⭐ 279 stars</sub></td>
+<td align="center"><a href="https://github.com/humanbound/humanbound/pulls?q=is%3Apr+author%3Aaryamangodara+is%3Amerged"><img src="https://img.shields.io/badge/merged%20PRs-2-10b981?style=for-the-badge&logo=github&logoColor=white" alt="2 merged PRs"></a><br><sub><a href="https://github.com/humanbound/humanbound/pulls?q=is%3Apr+author%3Aaryamangodara+is%3Amerged">View my merged PRs →</a></sub></td>
 </tr>
 </table>
 
