@@ -37,7 +37,7 @@ I build production LLM systems: RAG pipelines, agents, and the Python backends t
 
 ---
 
-#### Featured projects
+#### Featured projects 🚀
 
 <table>
 <tr>
