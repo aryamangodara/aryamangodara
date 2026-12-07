@@ -16,7 +16,6 @@
 - 💼 **AI Engineer**, previously at **Visteon** and **AP Guru** (Generative AI)
 - 🎓 **M.Sc. Data Science** at Universität Trier, Germany 🇩🇪
 - 🛠️ **I build** RAG pipelines, LLM agents and Python / FastAPI backends
-- 🌍 **Contributing to** Home Assistant Core, Haystack, Humanbound and Pydantic AI
 - 🔍 **Open to** working-student and internship roles in AI / ML
 
 ### 🌍 Open source contributions
