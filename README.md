@@ -1,46 +1,119 @@
-### Hi, I'm Aryaman 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:10b981&height=190&section=header&text=Aryaman%20Godara&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=AI%20Engineer%20%C2%B7%20M.Sc.%20Data%20Science%20%40%20Universit%C3%A4t%20Trier&descSize=16&descAlignY=58" width="100%" alt="Aryaman Godara"/>
 
-AI Engineer and M.Sc. Data Science student at **Universität Trier**, Germany.
-I build production LLM systems: RAG pipelines, agents, and the Python backends that run them.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2800&pause=900&color=10B981&center=true&vCenter=true&width=640&lines=I+build+production+RAG+pipelines+and+LLM+agents;Contributing+to+Haystack%2C+Home+Assistant+%26+Humanbound;Open+to+working-student+roles+in+Germany+%F0%9F%87%A9%F0%9F%87%AA" alt="I build production RAG pipelines and LLM agents"/>
+</p>
 
-- 🎓 M.Sc. Data Science, Universität Trier (2026 – present)
-- 💼 Previously AI Engineer at **Visteon** (RAG and LLM applications) and **AP Guru** (AI grading engine, FastAPI backend)
-- 🔭 Contributing to [Haystack](https://github.com/deepset-ai/haystack), [Home Assistant](https://github.com/home-assistant/core), [Humanbound](https://github.com/humanbound/humanbound) and [Pydantic AI](https://github.com/pydantic/pydantic-ai)
-- 🇩🇪 Open to working student and internship roles in AI / ML engineering in Germany
+<p align="center">
+  <a href="https://www.linkedin.com/in/aryamangodara/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://medium.com/@aryamangodara"><img src="https://img.shields.io/badge/Medium-111111?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/></a>
+  <a href="https://x.com/aryamangodara"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
+  <a href="mailto:godara.aryaman@gmail.com"><img src="https://img.shields.io/badge/Email-10B981?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
 
----
+### 🧑‍💻 About me
 
-#### Open source contributions
+```python
+class Aryaman:
+    role       = "AI Engineer"
+    studying   = "M.Sc. Data Science @ Universität Trier 🇩🇪"
+    previously = ["AI Engineer @ Visteon", "Generative AI Engineer @ AP Guru"]
+    builds     = ["RAG pipelines", "LLM agents", "Python / FastAPI backends"]
+    open_to    = "Working-student & internship roles in AI / ML"
+```
 
-| Project | Merged PR |
-|---|---|
-| [**Haystack**](https://github.com/deepset-ai/haystack) | [Fall back to `str()` when a tool result's `to_dict` fails](https://github.com/deepset-ai/haystack/pull/13843) |
-| | [Let `Pipeline.connect` accept a `Literal` output for an input of its value type](https://github.com/deepset-ai/haystack/pull/13642) |
-| | [Mark optional run variables in `MetaFieldRanker` and `FilterRetriever` docs](https://github.com/deepset-ai/haystack/pull/13621) |
-| [**Home Assistant**](https://github.com/home-assistant/core) | [Add diagnostics to GeoSphere Austria Warnings](https://github.com/home-assistant/core/pull/195103) |
-| [**Humanbound**](https://github.com/humanbound/humanbound) | [Add `hb orchestrators list`, `new` and `validate` CLI commands](https://github.com/humanbound/humanbound/pull/208) |
-| | [Load custom orchestrators as packages so they can import their own modules](https://github.com/humanbound/humanbound/pull/181) |
+### 🌍 Open source contributions
 
-In review: [Humanbound #234](https://github.com/humanbound/humanbound/pull/234) (configurable `LocalRunner` output folder) · [Pydantic AI #12952](https://github.com/pydantic/pydantic-ai/pull/12952) (multi-agent pattern docs)
+<!-- CONTRIBUTIONS:START -->
+<p align="center"><b>7</b> pull requests merged into <b>3</b> open source projects</p>
 
----
+<table align="center">
+<tr>
+<td align="center" width="96"><a href="https://github.com/home-assistant/core"><img src="https://github.com/home-assistant.png?size=96" width="44" alt="home-assistant"></a></td>
+<td width="260"><a href="https://github.com/home-assistant/core"><b>home-assistant/core</b></a><br><sub>⭐ 92.8k · 2 merged</sub></td>
+<td><a href="https://github.com/home-assistant/core/pull/196829">Add diagnostics to MeteoAlarm</a><br><a href="https://github.com/home-assistant/core/pull/195103">Add diagnostics to GeoSphere Austria Warnings</a></td>
+</tr>
+<tr>
+<td align="center" width="96"><a href="https://github.com/deepset-ai/haystack"><img src="https://github.com/deepset-ai.png?size=96" width="44" alt="deepset-ai"></a></td>
+<td width="260"><a href="https://github.com/deepset-ai/haystack"><b>deepset-ai/haystack</b></a><br><sub>⭐ 27.2k · 3 merged</sub></td>
+<td><a href="https://github.com/deepset-ai/haystack/pull/13843">Fall back to str() when a tool result's to_dict fails</a><br><a href="https://github.com/deepset-ai/haystack/pull/13642">Let Pipeline.connect accept a Literal output for an input of its value type</a><br><a href="https://github.com/deepset-ai/haystack/pull/13621">Mark optional run variables in MetaFieldRanker and FilterRetriever tables</a></td>
+</tr>
+<tr>
+<td align="center" width="96"><a href="https://github.com/humanbound/humanbound"><img src="https://github.com/humanbound.png?size=96" width="44" alt="humanbound"></a></td>
+<td width="260"><a href="https://github.com/humanbound/humanbound"><b>humanbound/humanbound</b></a><br><sub>⭐ 279 · 2 merged</sub></td>
+<td><a href="https://github.com/humanbound/humanbound/pull/208">Add hb orchestrators list, new and validate</a><br><a href="https://github.com/humanbound/humanbound/pull/181">Load custom orchestrators as packages so they can import their own modules</a></td>
+</tr>
+</table>
 
-#### Selected projects
+<p align="center"><sub>🔄 In review: <a href="https://github.com/home-assistant/core/pull/197166">home-assistant/core#197166</a> · <a href="https://github.com/humanbound/humanbound/pull/234">humanbound/humanbound#234</a> · <a href="https://github.com/pydantic/pydantic-ai/pull/12952">pydantic/pydantic-ai#12952</a></sub></p>
+<!-- CONTRIBUTIONS:END -->
 
-| Project | What it is | Stack |
-|---|---|---|
-| [**Cogni Chunk**](https://github.com/aryamangodara/congni-chunk) | Technical document analyst with structure-aware chunking and grounded, evidence-backed answers | Python, RAG, Streamlit |
-| [**OpenDiff StyleLab**](https://github.com/aryamangodara/openDiff-StyleLab) | Text-to-image, image-to-image style transfer and a LoRA fine-tuning loop on Stable Diffusion | PyTorch, Diffusers |
-| [**LoopCam**](https://github.com/aryamangodara/LoopCam) | Browser webcam app controlled by hand tracking, fully on-device | TypeScript, computer vision |
-| [**Snake Controller**](https://github.com/aryamangodara/snake_controller) | Snake game with cross-device multiplayer: play on desktop, steer from your phone in real time | JavaScript, Firebase |
-| [**Arcade Plaza**](https://github.com/aryamangodara/Arcade-Plaza) | Collection of casual mobile games (31★) | Dart, Flutter |
+<p align="center"><sub>Updated daily by a GitHub Action from my merged pull requests.</sub></p>
 
-#### Tech stack
+### 🚀 Featured projects
 
-**AI / ML:** Python · PyTorch · Hugging Face (Transformers, Diffusers) · LangChain · scikit-learn · RAG · agents
-**Retrieval:** FAISS · Pinecone
-**Backend & ops:** FastAPI · PostgreSQL · Alembic · Docker · GitHub Actions · AWS EC2
+<table>
+<tr>
+<td width="50%" valign="top">
 
-#### Elsewhere
+**[Cogni Chunk](https://github.com/aryamangodara/congni-chunk)**<br>
+Technical-document analyst with structure-aware chunking and grounded, evidence-backed answers.<br>
+<sub>`Python` · `RAG` · `Streamlit`</sub>
 
-[LinkedIn](https://www.linkedin.com/in/aryamangodara/) · [Medium](https://medium.com/@aryamangodara) · [X](https://x.com/aryamangodara) · godara.aryaman@gmail.com
+</td>
+<td width="50%" valign="top">
+
+**[OpenDiff StyleLab](https://github.com/aryamangodara/openDiff-StyleLab)**<br>
+Text-to-image, image-to-image style transfer and a LoRA fine-tuning loop on Stable Diffusion.<br>
+<sub>`PyTorch` · `Diffusers`</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[LoopCam](https://github.com/aryamangodara/LoopCam)**<br>
+Browser webcam app controlled by hand tracking, running fully on-device.<br>
+<sub>`TypeScript` · `Computer vision`</sub>
+
+</td>
+<td width="50%" valign="top">
+
+**[Snake Controller](https://github.com/aryamangodara/snake_controller)**<br>
+Multiplayer snake: play on desktop, steer from your phone in real time.<br>
+<sub>`JavaScript` · `Firebase`</sub>
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+**[Arcade Plaza](https://github.com/aryamangodara/Arcade-Plaza)** ⭐ 31<br>
+A collection of casual mobile games.<br>
+<sub>`Dart` · `Flutter`</sub>
+
+</td>
+</tr>
+</table>
+
+### 🛠️ Tech stack
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"/>
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face"/>
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain"/>
+  <img src="https://img.shields.io/badge/Haystack-1C3C3C?style=flat-square" alt="Haystack"/>
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
+  <img src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square" alt="FAISS"/>
+  <img src="https://img.shields.io/badge/Pinecone-000000?style=flat-square" alt="Pinecone"/>
+  <br>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/Alembic-6BA81E?style=flat-square" alt="Alembic"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS"/>
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:10b981,100:0f172a&height=100&section=footer" width="100%" alt=""/>
