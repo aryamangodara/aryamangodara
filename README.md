@@ -13,15 +13,11 @@
 
 ### 🧑‍💻 About me
 
-```python
-class Aryaman:
-    role           = "AI Engineer"
-    studying       = "M.Sc. Data Science @ Universität Trier 🇩🇪"
-    previously     = ["AI Engineer @ Visteon", "Generative AI Engineer @ AP Guru"]
-    builds         = ["RAG pipelines", "LLM agents", "Python / FastAPI backends"]
-    contributes_to = ["Home Assistant Core", "Haystack", "Humanbound", "Pydantic AI"]
-    open_to        = "Working-student & internship roles in AI / ML"
-```
+- 💼 **AI Engineer**, previously at **Visteon** and **AP Guru** (Generative AI)
+- 🎓 **M.Sc. Data Science** at Universität Trier, Germany 🇩🇪
+- 🛠️ **I build** RAG pipelines, LLM agents and Python / FastAPI backends
+- 🌍 **Contributing to** Home Assistant Core, Haystack, Humanbound and Pydantic AI
+- 🔍 **Open to** working-student and internship roles in AI / ML
 
 ### 🌍 Open source contributions
 
