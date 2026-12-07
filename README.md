@@ -1,20 +1,15 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:10b981&height=190&section=header&text=Aryaman%20Godara&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=AI%20Engineer%20%C2%B7%20M.Sc.%20Data%20Science%20%40%20Universit%C3%A4t%20Trier&descSize=16&descAlignY=58" width="100%" alt="Aryaman Godara"/>
+### Hi, I'm Aryaman 👋
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/aryamangodara/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://medium.com/@aryamangodara"><img src="https://img.shields.io/badge/Medium-111111?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/></a>
-  <a href="https://x.com/aryamangodara"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
-  <a href="mailto:godara.aryaman@gmail.com"><img src="https://img.shields.io/badge/Email-10B981?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-</p>
+AI Engineer and M.Sc. Data Science student at **Universität Trier**, Germany.
+I build production LLM systems: RAG pipelines, agents, and the Python backends that run them.
 
-### 🧑‍💻 About me
+- 🎓 M.Sc. Data Science, Universität Trier (2026 – present)
+- 💼 Previously AI Engineer at **Visteon** (RAG and LLM applications) and **AP Guru** (AI grading engine, FastAPI backend)
+- 🇩🇪 Open to working student and internship roles in AI / ML engineering in Germany
 
-- 💼 **AI Engineer**, previously at **Visteon** and **AP Guru** (Generative AI)
-- 🎓 **M.Sc. Data Science** at Universität Trier, Germany 🇩🇪
-- 🛠️ **I build** RAG pipelines, LLM agents and Python / FastAPI backends
-- 🔍 **Open to** working-student and internship roles in AI / ML
+---
 
-### 🌍 Open source contributions
+#### Open source contributions
 
 <!-- CONTRIBUTIONS:START -->
 <p align="center"><b>7</b> pull requests merged into <b>3</b> open source projects</p>
@@ -42,7 +37,9 @@
 
 <p align="center"><sub>Updated daily by a GitHub Action from my merged pull requests.</sub></p>
 
-### 🚀 Featured projects
+---
+
+#### Featured projects
 
 <table>
 <tr>
@@ -88,24 +85,12 @@ A collection of casual mobile games.<br>
 </tr>
 </table>
 
-### 🛠️ Tech stack
+#### Tech stack
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"/>
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face"/>
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain"/>
-  <img src="https://img.shields.io/badge/Haystack-1C3C3C?style=flat-square" alt="Haystack"/>
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
-  <img src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square" alt="FAISS"/>
-  <img src="https://img.shields.io/badge/Pinecone-000000?style=flat-square" alt="Pinecone"/>
-  <br>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-  <img src="https://img.shields.io/badge/Alembic-6BA81E?style=flat-square" alt="Alembic"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS"/>
-</p>
+**AI / ML:** Python · PyTorch · Hugging Face (Transformers, Diffusers) · LangChain · scikit-learn · RAG · agents
+**Retrieval:** FAISS · Pinecone
+**Backend & ops:** FastAPI · PostgreSQL · Alembic · Docker · GitHub Actions · AWS EC2
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:10b981,100:0f172a&height=100&section=footer" width="100%" alt=""/>
+#### Elsewhere
+
+[LinkedIn](https://www.linkedin.com/in/aryamangodara/) · [Medium](https://medium.com/@aryamangodara) · [X](https://x.com/aryamangodara) · godara.aryaman@gmail.com
