@@ -101,10 +101,7 @@ def build() -> str:
             "</tr>"
         )
 
-    total, projects = len(merged), len(repos)
     out = [
-        f'<p align="center"><b>{total}</b> pull requests merged into <b>{projects}</b> open source projects</p>',
-        "",
         '<table align="center">',
         *rows,
         "</table>",

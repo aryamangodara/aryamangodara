@@ -12,8 +12,6 @@ I build production LLM systems: RAG pipelines, agents, and the Python backends t
 #### Open source contributions
 
 <!-- CONTRIBUTIONS:START -->
-<p align="center"><b>7</b> pull requests merged into <b>3</b> open source projects</p>
-
 <table align="center">
 <tr>
 <td align="center" width="96"><a href="https://github.com/home-assistant/core"><img src="https://github.com/home-assistant.png?size=96" width="44" alt="home-assistant"></a></td>
