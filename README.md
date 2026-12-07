@@ -16,7 +16,6 @@
 
 ### 🌍 Open source contributions
 
-
 <!-- CONTRIBUTIONS:START -->
 <p align="center"><b>7</b> pull requests merged into <b>3</b> open source projects</p>
 
