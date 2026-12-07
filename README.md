@@ -16,7 +16,6 @@
 
 ### 🌍 Open source contributions
 
-> 🏠 **Now contributing to [Home Assistant Core](https://github.com/home-assistant/core)**, the open source smart-home platform behind millions of homes and one of the most active repositories on GitHub. I'm working through the integration [quality scale](https://developers.home-assistant.io/docs/core/integration-quality-scale/), adding diagnostics to weather-warning integrations such as GeoSphere Austria and MeteoAlarm.
 
 <!-- CONTRIBUTIONS:START -->
 <p align="center"><b>7</b> pull requests merged into <b>3</b> open source projects</p>
