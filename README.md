@@ -1,7 +1,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:10b981&height=190&section=header&text=Aryaman%20Godara&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=AI%20Engineer%20%C2%B7%20M.Sc.%20Data%20Science%20%40%20Universit%C3%A4t%20Trier&descSize=16&descAlignY=58" width="100%" alt="Aryaman Godara"/>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2800&pause=900&color=10B981&center=true&vCenter=true&width=640&lines=I+build+production+RAG+pipelines+and+LLM+agents;Contributing+to+Haystack%2C+Home+Assistant+%26+Humanbound;Open+to+working-student+roles+in+Germany+%F0%9F%87%A9%F0%9F%87%AA" alt="I build production RAG pipelines and LLM agents"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2800&pause=900&color=10B981&center=true&vCenter=true&width=640&lines=I+build+production+RAG+pipelines+and+LLM+agents;Contributing+to+Home+Assistant+Core+%F0%9F%8F%A0;Contributing+to+Haystack+%26+Humanbound;Open+to+working-student+roles+in+Germany+%F0%9F%87%A9%F0%9F%87%AA" alt="I build production RAG pipelines and LLM agents"/>
 </p>
 
 <p align="center">
@@ -15,14 +15,17 @@
 
 ```python
 class Aryaman:
-    role       = "AI Engineer"
-    studying   = "M.Sc. Data Science @ Universität Trier 🇩🇪"
-    previously = ["AI Engineer @ Visteon", "Generative AI Engineer @ AP Guru"]
-    builds     = ["RAG pipelines", "LLM agents", "Python / FastAPI backends"]
-    open_to    = "Working-student & internship roles in AI / ML"
+    role           = "AI Engineer"
+    studying       = "M.Sc. Data Science @ Universität Trier 🇩🇪"
+    previously     = ["AI Engineer @ Visteon", "Generative AI Engineer @ AP Guru"]
+    builds         = ["RAG pipelines", "LLM agents", "Python / FastAPI backends"]
+    contributes_to = ["Home Assistant Core", "Haystack", "Humanbound", "Pydantic AI"]
+    open_to        = "Working-student & internship roles in AI / ML"
 ```
 
 ### 🌍 Open source contributions
+
+> 🏠 **Now contributing to [Home Assistant Core](https://github.com/home-assistant/core)**, the open source smart-home platform behind millions of homes and one of the most active repositories on GitHub. I'm working through the integration [quality scale](https://developers.home-assistant.io/docs/core/integration-quality-scale/), adding diagnostics to weather-warning integrations such as GeoSphere Austria and MeteoAlarm.
 
 <!-- CONTRIBUTIONS:START -->
 <p align="center"><b>7</b> pull requests merged into <b>3</b> open source projects</p>
