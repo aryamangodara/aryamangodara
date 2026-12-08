@@ -14,23 +14,23 @@ I build production LLM systems: RAG pipelines, agents, and the Python backends t
 <!-- CONTRIBUTIONS:START -->
 <table align="center">
 <tr>
+<td align="center" width="96"><a href="https://github.com/deepset-ai/haystack"><img src="https://github.com/deepset-ai.png?size=96" width="44" alt="deepset-ai"></a></td>
+<td width="300"><a href="https://github.com/deepset-ai/haystack"><b>deepset-ai/haystack</b></a><br><sub>⭐ 27.2k stars</sub></td>
+<td align="center"><a href="https://github.com/deepset-ai/haystack/pulls?q=is%3Apr+author%3Aaryamangodara+is%3Amerged"><img src="https://img.shields.io/badge/merged%20PRs-4-10b981?style=for-the-badge&logo=github&logoColor=white" alt="4 merged PRs"></a><br><sub><a href="https://github.com/deepset-ai/haystack/pulls?q=is%3Apr+author%3Aaryamangodara+is%3Amerged">View my merged PRs →</a></sub></td>
+</tr>
+<tr>
 <td align="center" width="96"><a href="https://github.com/home-assistant/core"><img src="https://github.com/home-assistant.png?size=96" width="44" alt="home-assistant"></a></td>
 <td width="300"><a href="https://github.com/home-assistant/core"><b>home-assistant/core</b></a><br><sub>⭐ 92.8k stars</sub></td>
 <td align="center"><a href="https://github.com/home-assistant/core/pulls?q=is%3Apr+author%3Aaryamangodara"><img src="https://img.shields.io/badge/merged%20PRs-2-10b981?style=for-the-badge&logo=github&logoColor=white" alt="2 merged PRs"></a><br><sub><a href="https://github.com/home-assistant/core/pulls?q=is%3Apr+author%3Aaryamangodara">View my merged PRs →</a></sub></td>
 </tr>
 <tr>
-<td align="center" width="96"><a href="https://github.com/deepset-ai/haystack"><img src="https://github.com/deepset-ai.png?size=96" width="44" alt="deepset-ai"></a></td>
-<td width="300"><a href="https://github.com/deepset-ai/haystack"><b>deepset-ai/haystack</b></a><br><sub>⭐ 27.2k stars</sub></td>
-<td align="center"><a href="https://github.com/deepset-ai/haystack/pulls?q=is%3Apr+author%3Aaryamangodara+is%3Amerged"><img src="https://img.shields.io/badge/merged%20PRs-3-10b981?style=for-the-badge&logo=github&logoColor=white" alt="3 merged PRs"></a><br><sub><a href="https://github.com/deepset-ai/haystack/pulls?q=is%3Apr+author%3Aaryamangodara+is%3Amerged">View my merged PRs →</a></sub></td>
-</tr>
-<tr>
 <td align="center" width="96"><a href="https://github.com/humanbound/humanbound"><img src="https://github.com/humanbound.png?size=96" width="44" alt="humanbound"></a></td>
-<td width="300"><a href="https://github.com/humanbound/humanbound"><b>humanbound/humanbound</b></a><br><sub>⭐ 279 stars</sub></td>
+<td width="300"><a href="https://github.com/humanbound/humanbound"><b>humanbound/humanbound</b></a><br><sub>⭐ 282 stars</sub></td>
 <td align="center"><a href="https://github.com/humanbound/humanbound/pulls?q=is%3Apr+author%3Aaryamangodara+is%3Amerged"><img src="https://img.shields.io/badge/merged%20PRs-2-10b981?style=for-the-badge&logo=github&logoColor=white" alt="2 merged PRs"></a><br><sub><a href="https://github.com/humanbound/humanbound/pulls?q=is%3Apr+author%3Aaryamangodara+is%3Amerged">View my merged PRs →</a></sub></td>
 </tr>
 </table>
 
-<p align="center"><sub>🔄 In review: <a href="https://github.com/home-assistant/core/pull/197166">home-assistant/core#197166</a> · <a href="https://github.com/humanbound/humanbound/pull/234">humanbound/humanbound#234</a> · <a href="https://github.com/pydantic/pydantic-ai/pull/12952">pydantic/pydantic-ai#12952</a></sub></p>
+<p align="center"><sub>🔄 In review: <a href="https://github.com/home-assistant/core/pull/197387">home-assistant/core#197387</a> · <a href="https://github.com/home-assistant/core/pull/197166">home-assistant/core#197166</a> · <a href="https://github.com/humanbound/humanbound/pull/234">humanbound/humanbound#234</a> · <a href="https://github.com/pydantic/pydantic-ai/pull/12952">pydantic/pydantic-ai#12952</a></sub></p>
 <!-- CONTRIBUTIONS:END -->
 
 <p align="center"><sub>Updated daily by a GitHub Action from my merged pull requests.</sub></p>
