@@ -25,7 +25,7 @@ I build production LLM systems: RAG pipelines, agents, and the Python backends t
 </tr>
 <tr>
 <td align="center" width="96"><a href="https://github.com/humanbound/humanbound"><img src="https://github.com/humanbound.png?size=96" width="44" alt="humanbound"></a></td>
-<td width="300"><a href="https://github.com/humanbound/humanbound"><b>humanbound/humanbound</b></a><br><sub>⭐ 295 stars</sub></td>
+<td width="300"><a href="https://github.com/humanbound/humanbound"><b>humanbound/humanbound</b></a><br><sub>⭐ 297 stars</sub></td>
 <td align="center"><a href="https://github.com/humanbound/humanbound/pulls?q=is%3Apr+author%3Aaryamangodara+is%3Amerged"><img src="https://img.shields.io/badge/merged%20PRs-2-10b981?style=for-the-badge&logo=github&logoColor=white" alt="2 merged PRs"></a><br><sub><a href="https://github.com/humanbound/humanbound/pulls?q=is%3Apr+author%3Aaryamangodara+is%3Amerged">View my merged PRs →</a></sub></td>
 </tr>
 </table>
