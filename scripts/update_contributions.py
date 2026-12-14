@@ -90,14 +90,12 @@ def build() -> str:
         )["total_count"]
         merged_q = "+is%3Amerged" if indexed >= len(prs) else ""
         merged_url = f"https://github.com/{full_name}/pulls?q=is%3Apr+author%3A{USER}{merged_q}"
-        badge = f"https://img.shields.io/badge/merged%20PRs-{len(prs)}-10b981?style=for-the-badge&logo=github&logoColor=white"
         rows.append(
             "<tr>\n"
             f'<td align="center" width="96"><a href="{meta["html_url"]}"><img src="https://github.com/{owner}.png?size=96" width="44" alt="{owner}"></a></td>\n'
             f'<td width="300"><a href="{meta["html_url"]}"><b>{html.escape(meta["full_name"])}</b></a><br>'
             f"<sub>⭐ {stars} stars</sub></td>\n"
-            f'<td align="center"><a href="{merged_url}"><img src="{badge}" alt="{len(prs)} merged PRs"></a><br>'
-            f'<sub><a href="{merged_url}">View my merged PRs →</a></sub></td>\n'
+            f'<td align="center"><a href="{merged_url}">View my merged PRs →</a></td>\n'
             "</tr>"
         )
 
