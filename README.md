@@ -15,12 +15,12 @@ I build production LLM systems: RAG pipelines, agents, and the Python backends t
 <table align="center">
 <tr>
 <td align="center" width="96"><a href="https://github.com/home-assistant/core"><img src="https://github.com/home-assistant.png?size=96" width="44" alt="home-assistant"></a></td>
-<td width="300"><a href="https://github.com/home-assistant/core"><b>home-assistant/core</b></a><br><sub>⭐ 92.9k stars</sub></td>
+<td width="300"><a href="https://github.com/home-assistant/core"><b>home-assistant/core</b></a><br><sub>⭐ 93k stars</sub></td>
 <td align="center"><a href="https://github.com/home-assistant/core/pulls?q=is%3Apr+author%3Aaryamangodara">View my merged PRs →</a></td>
 </tr>
 <tr>
 <td align="center" width="96"><a href="https://github.com/deepset-ai/haystack"><img src="https://github.com/deepset-ai.png?size=96" width="44" alt="deepset-ai"></a></td>
-<td width="300"><a href="https://github.com/deepset-ai/haystack"><b>deepset-ai/haystack</b></a><br><sub>⭐ 27.2k stars</sub></td>
+<td width="300"><a href="https://github.com/deepset-ai/haystack"><b>deepset-ai/haystack</b></a><br><sub>⭐ 27.3k stars</sub></td>
 <td align="center"><a href="https://github.com/deepset-ai/haystack/pulls?q=is%3Apr+author%3Aaryamangodara+is%3Amerged">View my merged PRs →</a></td>
 </tr>
 <tr>
