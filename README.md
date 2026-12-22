@@ -19,6 +19,11 @@ I build production LLM systems: RAG pipelines, agents, and the Python backends t
 <td align="center"><a href="https://github.com/home-assistant/core/pulls?q=is%3Apr+author%3Aaryamangodara">View my merged PRs →</a></td>
 </tr>
 <tr>
+<td align="center" width="96"><a href="https://github.com/pydantic/pydantic-ai"><img src="https://github.com/pydantic.png?size=96" width="44" alt="pydantic"></a></td>
+<td width="300"><a href="https://github.com/pydantic/pydantic-ai"><b>pydantic/pydantic-ai</b></a><br><sub>⭐ 21.9k stars</sub></td>
+<td align="center"><a href="https://github.com/pydantic/pydantic-ai/pull/18771">View my co-authored PR →</a></td>
+</tr>
+<tr>
 <td align="center" width="96"><a href="https://github.com/deepset-ai/haystack"><img src="https://github.com/deepset-ai.png?size=96" width="44" alt="deepset-ai"></a></td>
 <td width="300"><a href="https://github.com/deepset-ai/haystack"><b>deepset-ai/haystack</b></a><br><sub>⭐ 27.3k stars</sub></td>
 <td align="center"><a href="https://github.com/deepset-ai/haystack/pulls?q=is%3Apr+author%3Aaryamangodara+is%3Amerged">View my merged PRs →</a></td>
@@ -33,7 +38,7 @@ I build production LLM systems: RAG pipelines, agents, and the Python backends t
 <p align="center"><sub>🔄 In review: <a href="https://github.com/DylanGore/PyMetEireann/pull/14">DylanGore/PyMetEireann#14</a> · <a href="https://github.com/home-assistant/core/pull/197387">home-assistant/core#197387</a> · <a href="https://github.com/humanbound/humanbound/pull/234">humanbound/humanbound#234</a></sub></p>
 <!-- CONTRIBUTIONS:END -->
 
-<p align="center"><sub>Updated daily by a GitHub Action from my merged pull requests.</sub></p>
+<p align="center"><sub>Updated daily by a GitHub Action from my merged and co-authored pull requests.</sub></p>
 
 ---
 
