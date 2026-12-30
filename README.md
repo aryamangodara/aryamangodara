@@ -20,7 +20,7 @@ I build production LLM systems: RAG pipelines, agents, and the Python backends t
 </tr>
 <tr>
 <td align="center" width="96"><a href="https://github.com/humanbound/humanbound"><img src="https://github.com/humanbound.png?size=96" width="44" alt="humanbound"></a></td>
-<td width="300"><a href="https://github.com/humanbound/humanbound"><b>humanbound/humanbound</b></a><br><sub>⭐ 332 stars</sub></td>
+<td width="300"><a href="https://github.com/humanbound/humanbound"><b>humanbound/humanbound</b></a><br><sub>⭐ 333 stars</sub></td>
 <td align="center"><a href="https://github.com/humanbound/humanbound/pulls?q=is%3Apr+author%3Aaryamangodara+is%3Amerged">View my merged PRs →</a></td>
 </tr>
 <tr>
@@ -40,7 +40,7 @@ I build production LLM systems: RAG pipelines, agents, and the Python backends t
 </tr>
 </table>
 
-<p align="center"><sub>🔄 In review: <a href="https://github.com/home-assistant/core/pull/199523">home-assistant/core#199523</a> · <a href="https://github.com/zed-industries/zed/pull/68487">zed-industries/zed#68487</a> · <a href="https://github.com/nextcloud/server/pull/68612">nextcloud/server#68612</a> · <a href="https://github.com/supabase/supabase/pull/55740">supabase/supabase#55740</a> · <a href="https://github.com/pydantic/pydantic-extra-types/pull/538">pydantic/pydantic-extra-types#538</a> · <a href="https://github.com/DylanGore/PyMetEireann/pull/14">DylanGore/PyMetEireann#14</a></sub></p>
+<p align="center"><sub>🔄 In review: <a href="https://github.com/zed-industries/zed/pull/68487">zed-industries/zed#68487</a> · <a href="https://github.com/nextcloud/server/pull/68612">nextcloud/server#68612</a> · <a href="https://github.com/supabase/supabase/pull/55740">supabase/supabase#55740</a> · <a href="https://github.com/pydantic/pydantic-extra-types/pull/538">pydantic/pydantic-extra-types#538</a> · <a href="https://github.com/DylanGore/PyMetEireann/pull/14">DylanGore/PyMetEireann#14</a></sub></p>
 <!-- CONTRIBUTIONS:END -->
 
 <p align="center"><sub>Updated daily by a GitHub Action from my merged and co-authored pull requests.</sub></p>
